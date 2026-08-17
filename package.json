@@ -1,0 +1,1 @@
+{"name":"node-inventory-reservation-conflict-detection-console","version":"1.0.0","scripts":{"test":"node --test"},"engines":{"node":">=20"}}
